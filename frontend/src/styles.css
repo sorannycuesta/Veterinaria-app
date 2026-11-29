@@ -1,0 +1,38 @@
+:root { --verde:#1f7a5c; --verde-osc:#165c45; --gris:#f3f5f4; --borde:#dde3e0; --texto:#1c2a25; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, "Segoe UI", Arial, sans-serif; background: var(--gris); color: var(--texto); }
+h1 { margin: 0 0 16px; font-size: 1.5rem; }
+.navbar { display:flex; align-items:center; gap:24px; padding:12px 24px; background: var(--verde); color:#fff; flex-wrap:wrap; }
+.navbar nav { display:flex; gap:16px; flex:1; }
+.navbar a { color:#d7efe6; text-decoration:none; padding:4px 0; }
+.navbar a.active { color:#fff; border-bottom:2px solid #fff; }
+.user { display:flex; align-items:center; gap:12px; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.card { background:#fff; border:1px solid var(--borde); border-radius:10px; padding:16px; margin-bottom:16px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:16px; }
+.stat { text-decoration:none; color:inherit; text-align:center; }
+.stat span { display:block; font-size:2.4rem; font-weight:700; color:var(--verde); }
+.form-row { display:flex; gap:8px; flex-wrap:wrap; }
+.form-row > * { flex:1 1 150px; }
+input, select { padding:9px 10px; border:1px solid var(--borde); border-radius:6px; font-size:1rem; }
+label { display:block; margin-bottom:12px; font-size:.9rem; }
+label input { display:block; width:100%; margin-top:4px; }
+button { background: var(--verde); color:#fff; border:0; padding:9px 14px; border-radius:6px; cursor:pointer; font-size:.95rem; }
+button:hover { background: var(--verde-osc); }
+button:disabled { opacity:.6; cursor:wait; }
+button.sec { background:#6b7a74; } button.peligro { background:#b3392f; }
+.table-wrap { overflow-x:auto; padding:0; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--borde); }
+th { background:#f8faf9; font-size:.85rem; text-transform:uppercase; color:#52625b; }
+.acciones { display:flex; gap:6px; flex-wrap:wrap; }
+.acciones button { padding:5px 10px; font-size:.8rem; }
+.badge { padding:3px 10px; border-radius:99px; font-size:.8rem; }
+.badge.pendiente { background:#fff1cc; color:#7a5a00; }
+.badge.atendida { background:#d9f2e6; color:#14583f; }
+.badge.cancelada { background:#fbdcd8; color:#8a2a20; }
+.error { color:#b3392f; margin:8px 0; }
+.muted { color:#6b7a74; } .small { font-size:.8rem; }
+.login-wrap { min-height:100vh; display:grid; place-items:center; padding:16px; }
+.login { width:100%; max-width:380px; }
+.login button { width:100%; margin-top:4px; }
